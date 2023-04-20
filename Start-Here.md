@@ -9,10 +9,10 @@ Please read everything carefully. Some of the things you might remember but some
 # Detailed todo list
 
 - Label data
-  - [ ] Move data to computer in malta (optional, but would make things faster, the laptop should have pytorch cpu installed)
+  - [x] Move data to computer in malta (optional, but would make things faster, the laptop should have pytorch cpu installed)
 - Create statistics for dataset
-  - [ ] Error distribution
-  - [ ] Error distribution by difficulty
+  - [x] Error distribution
+  - [x] Error distribution by difficulty
 - Train Model (see the notebook)
   - [ ] *Very Important!!!!* - Change the loss function
     - Current loss function is Cross Entropy loss
